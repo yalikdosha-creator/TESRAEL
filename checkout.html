@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>תשלום והשלמת הזמנה - Tesrael</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="info-page checkout-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="דף הבית של Tesrael">
+        <img src="logo.png" alt="Tesrael" class="brand-logo">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav">
+        <a href="index.html">דף הבית</a>
+        <a href="products.html">חנות</a>
+        <a href="about.html">אודות</a>
+        <a href="shipping.html">משלוחים</a>
+        <a href="returns.html">החזרות</a>
+        <a href="terms.html">תקנון</a>
+        <a href="privacy.html">פרטיות</a>
+        <a href="contact.html">יצירת קשר</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn" aria-label="פתיחת עגלה">
+        <span>עגלה</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section info-hero">
+      <div class="container">
+        <h1>השלמת הזמנה</h1>
+        <p class="info-lead">מלאו את הפרטים כדי לשלוח בקשת הזמנה. בשלב זה לא מתבצע תשלום באתר.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container checkout-grid">
+        <div class="info-card">
+          <h2>פרטי לקוח ומשלוח</h2>
+          <form id="checkoutForm" class="checkout-form" novalidate>
+            <label class="form-field"><span>שם מלא *</span><input type="text" name="fullName" required autocomplete="name"></label>
+            <label class="form-field"><span>טלפון *</span><input type="tel" name="phone" required autocomplete="tel"></label>
+            <label class="form-field"><span>אימייל *</span><input type="email" name="email" required autocomplete="email"></label>
+            <label class="form-field"><span>כתובת למשלוח *</span><input type="text" name="address" required autocomplete="street-address"></label>
+            <label class="form-field"><span>עיר *</span><input type="text" name="city" required autocomplete="address-level2"></label>
+
+            <div class="form-field shipping-fieldset">
+              <span class="filter-label" style="font-size:0.92rem;font-weight:600;color:var(--heading);">שיטת משלוח</span>
+              <div class="checkout-notice" id="shippingMethodNote">אפשרויות משלוח, עלויות וזמני אספקה יתווספו כאן לאחר שנגדיר אותם. כרגע לא מוצגות אפשרויות משלוח לבחירה.</div>
+            </div>
+
+            <label class="form-field"><span>הערות להזמנה (אופציונלי)</span><textarea name="notes" rows="3" placeholder="פרטים נוספים, שאלות התאמה או העדפות תיאום"></textarea></label>
+
+            <div class="checkout-notice">
+              <strong>חשוב:</strong> שליחת הטופס יוצרת בקשת הזמנה בלבד. לא מתבצע תשלום באתר ולא נשמרים פרטי אשראי.
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block checkout-submit">שליחת בקשת הזמנה</button>
+          </form>
+        </div>
+
+        <div class="info-card checkout-summary-card">
+          <h2>סיכום הזמנה</h2>
+          <div id="checkoutSummary" class="checkout-items"></div>
+          <div class="checkout-totals">
+            <div class="checkout-total-row"><span>סיכום מוצרים</span><span id="checkoutTotal">₪0</span></div>
+            <div class="checkout-total-row"><span>משלוח</span><span>יתואם בנפרד</span></div>
+            <div class="checkout-total-row final"><span>סכום מוצרים לתיאום</span><span id="checkoutTotalFinal">₪0</span></div>
+          </div>
+          <p class="muted-note">* עלות משלוח וזמן אספקה יתואמו בנפרד. הסכום הסופי ייקבע לאחר התיאום.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-inner footer-rich">
+      <div class="footer-links">
+        <a href="shipping.html">מדיניות משלוחים</a>
+        <a href="returns.html">מדיניות החזרות וביטול עסקה</a>
+        <a href="terms.html">תקנון ותנאי שימוש</a>
+        <a href="privacy.html">מדיניות פרטיות</a>
+        <a href="contact.html">יצירת קשר</a>
+      </div>
+      <div class="footer-contact">
+        <p><strong>יצירת קשר:</strong> <a href="contact.html">לעמוד יצירת הקשר</a></p>
+      </div>
+      <p>&copy; <span id="year"></span> Tesrael. חנות תצוגה — אינה חנות רשמית של טסלה.</p>
+      <p class="footer-note">Tesla ושמות הדגמים הם סימנים מסחריים של Tesla, Inc. ומשמשים לצורך ציון התאמה בלבד.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" id="whatsappFloat" href="contact.html" aria-label="יצירת קשר">יצירת קשר</a>
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="עגלת קניות">
+    <div class="cart-header">
+      <h3>העגלה שלך</h3>
+      <button class="icon-btn" id="closeCartBtn" aria-label="סגירת עגלה">&times;</button>
+    </div>
+    <div class="cart-body" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>סיכום ביניים</span>
+        <strong id="cartTotal">₪0</strong>
+      </div>
+      <p class="cart-disclaimer">המחירים מוצגים להמחשה בלבד. התשלום אינו זמין עדיין.</p>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">המשך לתשלום</button>
+    </div>
+  </aside>
+  <div class="product-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="פרטי מוצר">
+    <div class="product-modal-inner" id="productModalInner"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

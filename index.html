@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tesrael — חנות חלפים לטסלה</title>
+  <meta name="description" content="חלקי חילוף ואביזרים לטסלה. עיינו במחירים והוסיפו לעגלה — רכישה מקוונת תתווסף בקרוב." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="דף הבית של Tesrael">
+        <img src="logo.png" alt="Tesrael" class="brand-logo">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav">
+        <a href="index.html">דף הבית</a>
+        <a href="products.html">חנות</a>
+        <a href="about.html">אודות</a>
+        <a href="shipping.html">משלוחים</a>
+        <a href="returns.html">החזרות</a>
+        <a href="terms.html">תקנון</a>
+        <a href="privacy.html">פרטיות</a>
+        <a href="contact.html">יצירת קשר</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn" aria-label="פתיחת עגלה">
+        <span>עגלה</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-home">
+      <div class="container hero-home-grid">
+        <div class="hero-home-copy">
+          <p class="eyebrow">TESRAEL</p>
+          <h1 class="hero-title-main">אביזרים לטסלה,<br>בדיוק לדגם שלך.</h1>
+          <p class="hero-sub-main">חנות מקצועית לאביזרים וחלקים ל-Tesla. בחרו דגם, מצאו מוצר מתאים והוסיפו לעגלה בקלות.</p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-primary hero-cta">לחנות המוצרים</a>
+            <a href="#home-models" class="btn btn-secondary">בחירת דגם</a>
+          </div>
+        </div>
+        <div class="hero-home-media">
+          <img src="https://tse2.mm.bing.net/th?q=Tesla+Model+3+and+Model+Y+showroom+white+background&w=1200&h=675&c=7&rs=1&p=0&dpr=1&pid=1.7&mkt=en-US&adlt=moderate" alt="רכב טסלה" loading="eager" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="home-models">
+      <div class="container">
+        <div class="section-head">
+          <h2>בחרו את הדגם שלכם</h2>
+          <p>ארבעת דגמי Tesla המרכזיים - גישה מהירה למוצרים המתאימים.</p>
+        </div>
+        <div class="model-cards model-cards-main">
+          <a class="model-card" href="products.html?model=Model%203" data-model="Model 3">
+            <div class="model-card-image-wrap"><img src="https://tse2.mm.bing.net/th?q=Tesla+Model+3+car+white+background&w=640&h=360&c=7&rs=1&p=0&dpr=1&pid=1.7&mkt=en-US&adlt=moderate" alt="Tesla Model 3" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.parentElement.innerHTML='<span class=&quot;model-card-fallback&quot;>Model 3</span>';"></div>
+            <span class="model-card-name">Model 3</span>
+          </a>
+          <a class="model-card" href="products.html?model=Model%20Y" data-model="Model Y">
+            <div class="model-card-image-wrap"><img src="https://tse2.mm.bing.net/th?q=Tesla+Model+Y+car+white+background&w=640&h=360&c=7&rs=1&p=0&dpr=1&pid=1.7&mkt=en-US&adlt=moderate" alt="Tesla Model Y" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.parentElement.innerHTML='<span class=&quot;model-card-fallback&quot;>Model Y</span>';"></div>
+            <span class="model-card-name">Model Y</span>
+          </a>
+          <a class="model-card" href="products.html?model=Model%20S" data-model="Model S">
+            <div class="model-card-image-wrap"><img src="https://tse2.mm.bing.net/th?q=Tesla+Model+S+car+white+background&w=640&h=360&c=7&rs=1&p=0&dpr=1&pid=1.7&mkt=en-US&adlt=moderate" alt="Tesla Model S" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.parentElement.innerHTML='<span class=&quot;model-card-fallback&quot;>Model S</span>';"></div>
+            <span class="model-card-name">Model S</span>
+          </a>
+          <a class="model-card" href="products.html?model=Model%20X" data-model="Model X">
+            <div class="model-card-image-wrap"><img src="https://tse2.mm.bing.net/th?q=Tesla+Model+X+car+white+background&w=640&h=360&c=7&rs=1&p=0&dpr=1&pid=1.7&mkt=en-US&adlt=moderate" alt="Tesla Model X" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.parentElement.innerHTML='<span class=&quot;model-card-fallback&quot;>Model X</span>';"></div>
+            <span class="model-card-name">Model X</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="home-categories">
+      <div class="container">
+        <div class="section-head">
+          <h2>קטגוריות מוצרים</h2>
+          <p>מצאו במהירות את סוג האביזר שאתם מחפשים.</p>
+        </div>
+        <div class="category-cards" id="homeCategoryCards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head row">
+          <div>
+            <h2>מוצרים מובילים</h2>
+            <p>בחירה מהירה ממוצרים פופולריים בחנות.</p>
+          </div>
+          <a href="products.html" class="btn btn-secondary">לכל המוצרים</a>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-inner footer-rich">
+      <div class="footer-links">
+        <a href="shipping.html">מדיניות משלוחים</a>
+        <a href="returns.html">מדיניות החזרות וביטול עסקה</a>
+        <a href="terms.html">תקנון ותנאי שימוש</a>
+        <a href="privacy.html">מדיניות פרטיות</a>
+        <a href="contact.html">יצירת קשר</a>
+      </div>
+      <div class="footer-contact">
+        <p><strong>יצירת קשר:</strong> <a href="contact.html">לעמוד יצירת הקשר</a></p>
+      </div>
+      <p>&copy; <span id="year"></span> Tesrael. חנות תצוגה — אינה חנות רשמית של טסלה.</p>
+      <p class="footer-note">Tesla ושמות הדגמים הם סימנים מסחריים של Tesla, Inc. ומשמשים לצורך ציון התאמה בלבד.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" id="whatsappFloat" href="contact.html" aria-label="יצירת קשר">יצירת קשר</a>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="עגלת קניות">
+    <div class="cart-header">
+      <h3>העגלה שלך</h3>
+      <button class="icon-btn" id="closeCartBtn" aria-label="סגירת עגלה">&times;</button>
+    </div>
+    <div class="cart-body" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>סיכום ביניים</span>
+        <strong id="cartTotal">₪0</strong>
+      </div>
+      <p class="cart-disclaimer">המחירים מוצגים להמחשה בלבד. התשלום אינו זמין עדיין.</p>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">המשך לתשלום</button>
+    </div>
+  </aside>
+
+  <div class="product-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="פרטי מוצר">
+    <div class="product-modal-inner" id="productModalInner"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
